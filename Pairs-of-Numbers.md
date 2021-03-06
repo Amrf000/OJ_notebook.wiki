@@ -13,15 +13,19 @@ The input contains the only integer n (1 ≤ n ≤ 106).Process to the end of fi
 Print the only integer k.
 
  输入样例1:
+```
  5
  1
-
+```
 
 输出样例1:
+```
  3
  0
-
+```
  */
+
+```
 #include <iostream>
 #include <cmath>
 using namespace std;
@@ -53,3 +57,4 @@ int main() {
     }
     return 0;
 }
+```
