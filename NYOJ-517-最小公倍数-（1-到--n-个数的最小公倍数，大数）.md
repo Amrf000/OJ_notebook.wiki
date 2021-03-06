@@ -24,7 +24,15 @@
 12
 2520 = 2^3 * 3^2 * 5^1 * 7^1
 ```
- */
+ */    
+参考:
+[https://hanks.pub/2013/10/23/NYOJ_517_%E6%9C%80%E5%B0%8F%E5%85%AC%E5%80%8D%E6%95%B0_%EF%BC%881-n_%E4%B8%AA%E6%95%B0%E7%9A%84%E6%9C%80%E5%B0%8F%E5%85%AC%E5%80%8D%E6%95%B0%EF%BC%8C%E5%A4%A7%E6%95%B0%EF%BC%89/](https://hanks.pub/2013/10/23/NYOJ_517_%E6%9C%80%E5%B0%8F%E5%85%AC%E5%80%8D%E6%95%B0_%EF%BC%881-n_%E4%B8%AA%E6%95%B0%E7%9A%84%E6%9C%80%E5%B0%8F%E5%85%AC%E5%80%8D%E6%95%B0%EF%BC%8C%E5%A4%A7%E6%95%B0%EF%BC%89/) 
+大数相乘:  
+（1）转换并反转，字符串转换为数字并将字序反转；
+（2）逐位相乘，结果存放在result_num[i+j]中；
+（3）处理进位，消除多余的0；
+（4）转换并反转，将计算结果转换为字符串并反转。   
+[https://www.cnblogs.com/heyonggang/p/3599857.html](https://www.cnblogs.com/heyonggang/p/3599857.html)  
 
 ```
 #include <iostream>
