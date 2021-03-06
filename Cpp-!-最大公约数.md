@@ -1,3 +1,4 @@
+[https://blog.csdn.net/weixin_42228705/article/details/100082286 ](https://blog.csdn.net/weixin_42228705/article/details/100082286 )
 /* C++ ! 最大公约数 ！（大数）
 题目描述
 从n个不同元素中，任取m(m≤n)个元素并成一组，叫做从n个不同元素中取出m个元素的一个组合；从n个不同元素中取出m(m≤n)个元素的所有组合的个数，
