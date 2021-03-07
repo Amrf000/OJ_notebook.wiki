@@ -1,4 +1,5 @@
 https://leetcode-cn.com/problems/minimum-number-of-refueling-stops/
+```
 #include <algorithm>
 using namespace std;
 
@@ -45,7 +46,7 @@ public:
                     }
                 }
                 if(stations[i][1]>0){
-                    que.push(stations[i][1]);
+                    que.push(stations[i][1]); // 注意这个push的位置
                 }
                 if(!find){
                     return -1;
@@ -55,3 +56,4 @@ public:
         return ans;
     }
 };
+```
